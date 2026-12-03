@@ -1,0 +1,9 @@
+{
+  "name": "POLICE FILE",
+  "short_name": "POLICE FILE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f9fc",
+  "theme_color": "#101d32",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
